@@ -12,8 +12,7 @@
 ###  PowerShell предоставя по-мощни възможности за управление на услуги чрез cmdlet-и като Get-Service, Start-Service, Stop-Service, и New-Service.
 - Get-Service - показване на всички услуги
 - Start-Service -Name <име на услуга> - спиране на услуга
-- New-Service -Name "<име на услуга>" -BinaryPathName "<път до изпълнимия файл>" -DisplayName "<показано име>" -Description "<описание>" - създаване на нова услуга
--
+- New-Service -Name "<име на услуга>" -BinaryPathName "<път до изпълнимия файл>" -DisplayName "<показано име>" -Description "<описание>" - създаване на нова услуга.
 
 
 
