@@ -1,5 +1,5 @@
 ## Конзолни команди за изследване на Windows система
-
+```sh
 - ver - версия на Windows
 - whoami /all - информация за потребителя
 - hostname - име на системата
@@ -13,3 +13,4 @@
 - net accounts - политики за акаунти
 - wmic useraccount get name,sid
 - netstat -a - отворени портове на машината
+```
