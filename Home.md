@@ -1,1 +1,1 @@
-Welcome to the MOC wiki!
+Тук ще разгледаме някой основни конзолни команди в Windows и Linux.
